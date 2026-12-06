@@ -20,9 +20,9 @@
     "lint": "oxlint --type-aware"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1",
-    "@vitest/coverage-v8": "^5.1.0",
-    "oxlint": "^1.93.0",
+    "@playwright/test": "1.65.2",
+    "@vitest/coverage-v8": "^5.1.2",
+    "oxlint": "^1.96.0",
     "oxlint-tsgolint": "^7.0.2006",
     "typescript": "^7.0.2",
     "vitest": "^5.1.0"
